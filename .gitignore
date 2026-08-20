@@ -1,0 +1,9 @@
+bin/
+*.dll
+*.pdb
+state.json
+collector.log
+data/
+*.csv
+.vs/
+.vscode/
